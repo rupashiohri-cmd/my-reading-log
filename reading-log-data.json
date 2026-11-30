@@ -1106,7 +1106,7 @@
       "shelf": "reading",
       "owned": true,
       "totalPages": 300,
-      "currentPage": 66,
+      "currentPage": 107,
       "rating": 0,
       "dateAdded": "2026-11-25",
       "dateStarted": "2026-11-25",
@@ -1119,6 +1119,10 @@
         {
           "date": "2026-11-26",
           "page": 66
+        },
+        {
+          "date": "2026-11-30",
+          "page": 107
         }
       ]
     }
