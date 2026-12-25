@@ -1170,6 +1170,20 @@
           "page": 332
         }
       ]
+    },
+    {
+      "id": "1g5arhv9my35lf3l",
+      "title": "The Housemaid",
+      "author": "Freida McFadden",
+      "shelf": "toRead",
+      "owned": true,
+      "totalPages": 306,
+      "currentPage": 0,
+      "rating": 0,
+      "dateAdded": "2026-12-25",
+      "dateStarted": null,
+      "dateFinished": null,
+      "log": []
     }
   ],
   "goals": {
