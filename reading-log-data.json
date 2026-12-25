@@ -944,7 +944,7 @@
       "title": "Days at the Morisaki Bookshop (Days at the Morisaki Bookshop, #1)",
       "author": "Satoshi Yagisawa",
       "shelf": "toRead",
-      "owned": false,
+      "owned": true,
       "totalPages": 150,
       "currentPage": 0,
       "rating": 0,
